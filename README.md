@@ -1,4 +1,6 @@
-## Hi there 👋
+> "When a measure becomes a target, it ceases to be a good measure."
+>
+> — Goodhart's Law
 
 <!--
 **Shubhajeetgithub/Shubhajeetgithub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
